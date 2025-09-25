@@ -1,140 +1,135 @@
 
 
----
+# TokenForge: The Aptos Token Launchpad
 
-```markdown
-# 🔨 TokenForge
+TokenForge is a robust, full-stack platform for the seamless creation, deployment, and management of fungible tokens on the Aptos blockchain. It provides a comprehensive suite of tools for developers and creators to launch custom tokens through an intuitive user interface, backed by a powerful and secure backend architecture.
 
-TokenForge is a professional AI Agent and meme coin launchpad on the Aptos blockchain. It enables users to craft, launch, and manage tokens with precision using an intuitive frontend and powerful backend integration with smart contracts on Aptos.
+-----
 
----
+## Table of Contents
 
-## 🔥 Features
+  - [Key Features](https://www.google.com/search?q=%23key-features)
+  - [Technology Stack](https://www.google.com/search?q=%23technology-stack)
+  - [Project Architecture](https://www.google.com/search?q=%23project-architecture)
+  - [Getting Started](https://www.google.com/search?q=%23getting-started)
+      - [Prerequisites](https://www.google.com/search?q=%23prerequisites)
+      - [Installation](https://www.google.com/search?q=%23installation)
+      - [Running the Application](https://www.google.com/search?q=%23running-the-application)
+  - [Core Workflow](https://www.google.com/search?q=%23core-workflow)
+  - [Contributing](https://www.google.com/search?q=%23contributing)
+  - [License](https://www.google.com/search?q=%23license)
 
-- 🚀 Launch meme coins and AI Agent tokens
-- ✍️ Fully customizable token parameters (name, symbol, image, supply, etc.)
-- 📊 Token explorer with live price, market cap, volume, liquidity, and holders
-- 🧠 Agent profile and token page with updates
-- 🔄 Integrated with Aptos blockchain for real-time deployment
-- 🌊 Integrated token swap via Liquidswap
+-----
 
----
+## Key Features
 
-## 🧱 Tech Stack
+  - **Effortless Token Creation**: Design and deploy custom fungible tokens with an intuitive, guided interface, abstracting away the complexities of smart contract interaction.
+  - **Comprehensive Customization**: Define all essential token parameters, including name, symbol, description, icon, and total supply.
+  - **Real-time Analytics Dashboard**: Monitor key on-chain metrics for all listed tokens, including live price data, market capitalization, 24-hour volume, liquidity, and holder distribution.
+  - **Dedicated Token Pages**: Each token receives a unique, shareable page displaying its metadata and a dedicated section for creators to post project updates.
+  - **Seamless Aptos Integration**: Direct deployment and interaction with the Aptos blockchain using smart contracts written in the Move language.
+  - **Built-in DEX Integration**: Facilitates immediate trading and liquidity for newly created tokens through an integration with the Liquidswap protocol.
 
-- **Frontend**: React.js + TailwindCSS + Next.js
-- **Backend**: Node.js + Express
-- **Blockchain**: Aptos + Move language smart contracts
+-----
 
----
+## Technology Stack
 
-## 📦 Project Structure
+The platform is built using a modern, scalable technology stack:
 
-```bash
-TokenForge/
-├── contract-backend/      # Aptos contract logic and backend API
-├── frontend/              # React frontend UI
-├── README.md              # You're reading it!
+| Component      | Technology                                    |
+| -------------- | --------------------------------------------- |
+| **Frontend** | Next.js, React.js, Tailwind CSS               |
+| **Backend** | Node.js, Express                              |
+| **Blockchain** | Aptos Network, Move (Smart Contract Language) |
+
+-----
+
+## Project Architecture
+
+The repository is organized into two primary packages: a backend service and a frontend client.
+
+```
+/
+├── backend/        # Node.js API and Aptos smart contract integration
+├── frontend/       # Next.js client application
+└── README.md
 ```
 
----
+-----
 
-## 🚀 Getting Started
+## Getting Started
+
+Follow these instructions to set up and run the project in your local development environment.
 
 ### Prerequisites
 
-- Node.js (v16+)
-- npm or Yarn
-- Aptos CLI (for local deployments)
-- Petra Wallet (for testing)
+Ensure you have the following software installed on your system:
 
----
+  - Node.js (v16.0 or later)
+  - NPM or Yarn package manager
+  - Aptos CLI
+  - Petra Wallet browser extension (or another compatible Aptos wallet)
 
-## ⚙️ Setup
+### Installation
 
-### 1. Clone the repository
+1.  **Clone the Repository**
 
-```bash
-git clone https://github.com/patelvishal1401/TokenForge.git
-cd TokenForge
-```
+    ```sh
+    git clone https://github.com/patelvishal1401/TokenForge.git
+    cd TokenForge
+    ```
 
-### 2. Install Dependencies
+2.  **Install Backend Dependencies**
 
-```bash
-# Backend
-cd contract-backend
-npm install
+    ```sh
+    cd backend
+    npm install
+    ```
 
-# Frontend
-cd ../frontend
-npm install
-```
+3.  **Install Frontend Dependencies**
 
-### 3. Start the App
+    ```sh
+    cd ../frontend
+    npm install
+    ```
 
-```bash
-# Run backend
-cd contract-backend
-npm run dev
+### Running the Application
 
-# Run frontend
-cd ../frontend
-npm run dev
-```
+Both the backend and frontend servers must be running concurrently.
 
-The frontend will be available at [http://localhost:3000](http://localhost:3000)
+1.  **Start the Backend Server**
 
----
+    ```sh
+    # From the /backend directory
+    npm run dev
+    ```
 
-## ✨ How to Use
+2.  **Start the Frontend Development Server**
 
-### 🪙 Create Token
+    ```sh
+    # From the /frontend directory
+    npm run dev
+    ```
 
-1. Go to `Create Token` page
-2. Fill in:
-   - Token Name & Symbol
-   - Project Website
-   - Description & Image
-   - Supply (Max Token)
-3. Connect Wallet (Martian)
-4. Deploy Token on Aptos with one click
+The application will be accessible at `http://localhost:3000`.
 
-### 📈 Explore Token
+-----
 
-- Click any listed token to view:
-  - Token metadata
-  - Price, market cap, volume
-  - Creator address
-  - Liquidity and holders
-  - Trade on Liquidswap
+## Core Workflow
 
-### 🌐 View Example
+1.  **Token Creation**: Navigate to the "Create Token" page and complete the form with your token's metadata. Connect your Aptos wallet and submit the transaction to deploy the token contract.
+2.  **Token Exploration**: The main dashboard lists all tokens created through the platform. Select any token to navigate to its dedicated page.
+3.  **Data Analysis**: On the token page, review real-time market data, view the holder distribution, and read project updates posted by the creator.
+4.  **Trading**: Use the integrated "Trade on Liquidswap" button to be redirected to the corresponding liquidity pool to trade the token.
 
-👉 [Ghibli Token Page](https://tokenforge-app.vercel.app/token/Ghibli)
+-----
 
----
+## Contributing
 
-## 🙌 Contributing
+Contributions are welcome. Please fork the repository, create a new feature branch, and submit a pull request for review. For major changes, please open an issue first to discuss what you would like to change.
 
-Contributions are welcome!
+-----
 
-1. Fork the repo
-2. Create your branch (`git checkout -b feature/foo`)
-3. Commit your changes
-4. Push and submit a PR
+## License
 
----
-
-## 📝 License
-
-MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-## 📬 Contact
-
-Built by [@patelvishal1401](https://github.com/patelvishal1401)  
-Live at: [tokenforge-app.vercel.app](https://tokenforge-app.vercel.app)
-
----
+This project is licensed under the MIT License. See the [LICENSE](https://www.google.com/search?q=LICENSE) file for more details.
