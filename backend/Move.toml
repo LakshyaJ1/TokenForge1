@@ -1,0 +1,9 @@
+[package]
+name = "lakshyaj"
+version = "0.1.0"
+
+[addresses]
+lakshyaj = "_"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework/", rev = "main" }
